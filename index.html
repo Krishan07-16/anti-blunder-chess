@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en" data-board-theme="green">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anti-Blunder Chess — 100 to 1000 Elo Beginner Habit Trainer &amp; Free Coach Spar</title>
+  <meta name="description" content="Free 30-day chess habit trainer taking 100–1000 Elo beginners beyond hanging pieces and rushing. Includes 241 interactive drills, 91 voiced lessons, live Coach Spar with Blunder Shield, 15-Game Chess.com/Lichess Blunder DNA, and engine-free Game Review." />
+  <meta name="keywords" content="anti blunder chess, how to stop blundering in chess, beginner chess course 100 to 1000 elo, free chess.com game review alternative, dr wolf free alternative, cct chess checklist" />
+  <meta property="og:title" content="Anti-Blunder Chess — Stop Hanging Pieces &amp; Reach 1000 Elo" />
+  <meta property="og:description" content="30-day structured course (241 drills + Coach voice), Live Coach Sparring with Blunder Shield, and 15-Game Chess.com/Lichess Blunder DNA — 100% free in your browser." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Anti-Blunder Chess",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "url": "https://antiblunderchess.vercel.app/",
+        "description": "Free 30-day beginner chess habit simulator taking 100 to 1000 Elo players past 1-move hanging pieces, 2-4 second rush mistakes, and early opening traps without confusing Stockfish eval bars.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "30-Day 100 to 1000 Elo Habit Curriculum with 241 interactive drills and 91 voiced lessons",
+          "Live Coach Sparring Arena with 400/600/800 Elo Bots and real-time Blunder Shield takebacks",
+          "15-Game Chess.com and Lichess Blunder DNA scanner with automatic custom Blunder Deck generation",
+          "Engine-free Habit Game Review flagging hanging pieces, uncastled Kings, and time-rush blunders",
+          "Spaced Repetition Due Today review queue and 2-Minute Diagnostic Placement Test"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best free way to stop blundering pieces below 1000 Elo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Train a consistent 3-Second CCT Safety Scan (Checks, Captures, Threats) and count defenders before moving, rather than memorizing deep opening theory. Anti-Blunder Chess teaches this across 30 daily lessons, 241 drills, and live Coach Sparring with a real-time Blunder Shield."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is habit-based Game Review better than deep Stockfish bars for chess beginners?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Below 800 Elo, games are almost always decided by 1-move hanging pieces, overlooked mates, or moving in 2 to 4 seconds with minutes left on the clock. Deep Stockfish centipawn evaluations highlight five-move positional nuances beginners cannot apply, whereas Anti-Blunder Chess flags the exact human habits causing losses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I analyze my recent Chess.com or Lichess games automatically for free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Open Game Review in Anti-Blunder Chess, choose Load / Fetch Game, enter your Chess.com or Lichess username, and click Scan 15 Games to generate your Blunder DNA summary and build a custom Spaced Repetition Blunder Deck from your real losses."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23312e2b'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='40' fill='%2381b64c'%3E%E2%99%9E%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ==================== LEFT NAVIGATION RAIL ==================== -->
+    <aside class="rail" aria-label="Primary navigation">
+      <button type="button" id="rail-home-link" class="rail-brand" title="Course Map">
+        <span class="rail-mark" aria-hidden="true">
+          <svg viewBox="0 0 45 45" width="24" height="24" aria-hidden="true">
+            <path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#f4f2ee"/>
+            <path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#f4f2ee"/>
+            <circle cx="15" cy="15.5" r="1.1" fill="#312e2b"/>
+          </svg>
+        </span>
+        <span class="rail-brand-text">
+          <span class="rail-brand-title">Anti-Blunder</span>
+          <span class="rail-brand-sub">100 → 1000 Trainer</span>
+        </span>
+      </button>
+
+      <nav class="rail-nav" aria-label="Main sections">
+        <button type="button" class="tab-btn rail-item active" data-tab="home" title="Course Map">
+          <span class="rail-ico" data-icon="home"></span>
+          <span class="rail-label">Course</span>
+        </button>
+        <button type="button" class="tab-btn rail-item" data-tab="drills" title="Practice Library">
+          <span class="rail-ico" data-icon="layers"></span>
+          <span class="rail-label" id="nav-library-label">Library</span>
+          <span class="rail-badge hidden" id="nav-lib-badge">0</span>
+        </button>
+        <button type="button" class="tab-btn rail-item" data-tab="spar" title="Coach Spar">
+          <span class="rail-ico" data-icon="swords"></span>
+          <span class="rail-label">Coach Spar</span>
+        </button>
+        <button type="button" class="tab-btn rail-item" data-tab="review" title="Game Review">
+          <span class="rail-ico" data-icon="activity"></span>
+          <span class="rail-label">Game Review</span>
+        </button>
+        <button type="button" class="tab-btn rail-item" data-tab="settings" title="Settings &amp; Backups">
+          <span class="rail-ico" data-icon="settings"></span>
+          <span class="rail-label">Settings</span>
+        </button>
+      </nav>
+
+      <div class="rail-foot">
+        <span id="top-streak" class="streak-badge" title="Daily anti-blunder training streak"><span data-icon="flame"></span> <span id="top-streak-num">0d</span></span>
+        <span id="top-progress" class="stat-summary">Day 1/30 · 0/241</span>
+      </div>
+    </aside>
+
+    <main class="container">
+      <!-- ==================== VIEW: COURSE HOME / 30-DAY MAP ==================== -->
+      <section id="view-home" class="view active">
+        <div class="page-scroll home-wrap">
+          <header class="home-hero">
+            <div class="home-hero-main">
+              <div class="eyebrow">30-DAY COURSE · 100 → 1000 ELO</div>
+              <h1 class="home-title">Stop hanging pieces.<br /><span>Build a 1000-Elo safety habit.</span></h1>
+              <p class="home-lede">One calm daily lesson, 5–8 board drills, and a real-game check. No confusing engine bars, no opening theory overload — just the pre-move habits that end blunders.</p>
+              <div class="home-upnext" id="home-upnext">Up next · Day 1</div>
+              <div class="home-actions">
+                <button type="button" id="home-continue-btn" class="btn btn-primary btn-lg">
+                  <span id="home-continue-label">Continue Day 1</span>
+                  <span data-icon="chevronRight"></span>
+                </button>
+                <button type="button" id="open-placement-btn" class="btn btn-lg" title="2-Minute Diagnostic Level Test"><span data-icon="target"></span> Level Check</button>
+              </div>
+              <div class="home-progress">
+                <div class="home-progress-head">
+                  <span>Course progress</span>
+                  <span id="home-progress-label">0 of 30 days complete</span>
+                </div>
+                <div class="pace-track"><div id="home-progress-fill" class="pace-fill" style="width:0%"></div></div>
+              </div>
+            </div>
+
+            <div class="home-hero-stats" aria-label="Your progress">
+              <div class="hero-stat">
+                <div class="hero-stat-top"><span data-icon="flame"></span> Streak</div>
+                <div class="hero-stat-val" id="home-streak">0d</div>
+                <div class="hero-stat-sub">days in a row</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-top"><span data-icon="target"></span> Est. rating</div>
+                <div class="hero-stat-val" id="home-elo">~100</div>
+                <div class="hero-stat-sub">habit rating</div>
+              </div>
+              <button type="button" class="hero-stat hero-stat-btn" id="home-due-tile" title="Open your Due Today review queue">
+                <div class="hero-stat-top"><span data-icon="sparkles"></span> Due today</div>
+                <div class="hero-stat-val" id="home-due">0</div>
+                <div class="hero-stat-sub">mistakes to review</div>
+              </button>
+              <div class="hero-stat">
+                <div class="hero-stat-top"><span data-icon="layers"></span> Drills</div>
+                <div class="hero-stat-val" id="home-drills">0/241</div>
+                <div class="hero-stat-sub">mastered</div>
+              </div>
+            </div>
+          </header>
+
+          <div class="home-map-head">
+            <div>
+              <h2 class="section-title">Course Map</h2>
+              <p class="section-sub">30 short days across 3 phases. Pick any day to jump in — or follow the green button.</p>
+            </div>
+            <div class="home-legend" aria-hidden="true">
+              <span><i class="legend-dot done"></i> Done</span>
+              <span><i class="legend-dot current"></i> Up next</span>
+              <span><i class="legend-dot"></i> Open</span>
+            </div>
+          </div>
+          <div id="home-phase-list" class="home-phase-list"></div>
+
+          <footer class="home-foot">
+            <span>100% local static web app — zero tracking, zero ads, zero data sent to servers.</span>
+            <a href="blog/index.html">Beginner chess guides →</a>
+          </footer>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: FOCUS LESSON / DRILL SCREEN ==================== -->
+      <section id="view-daily" class="view">
+        <div class="focus-bar">
+          <div class="focus-bar-left">
+            <button id="back-to-course-btn" type="button" class="btn btn-ghost"><span data-icon="chevronLeft"></span> Course Map</button>
+            <span id="focus-crumb" class="focus-crumb">Day 1 of 30</span>
+          </div>
+          <div class="day-nav-cluster">
+            <button id="prev-day-btn" type="button" class="btn btn-icon" title="Previous Day" aria-label="Previous Day"><span data-icon="chevronLeft"></span></button>
+            <button id="drawer-toggle-btn" type="button" class="btn btn-compact" title="Jump to any day"><span data-icon="grid"></span> <span id="drawer-btn-label">Day 1 of 30</span></button>
+            <button id="next-day-btn" type="button" class="btn btn-icon" title="Next Day" aria-label="Next Day"><span data-icon="chevronRight"></span></button>
+          </div>
+        </div>
+
+        <div id="day-drawer" class="day-drawer hidden"></div>
+
+        <div class="workspace-grid">
+          <div class="board-card">
+            <div class="board-header">
+              <span id="daily-turn-badge" class="turn-badge">
+                <span class="turn-dot white"></span>
+                <span>White to move</span>
+              </span>
+              <span id="daily-material-badge" class="brand-sub"></span>
+            </div>
+
+            <div class="board-wrap" id="daily-board-wrap">
+              <div id="daily-board" class="board-grid"></div>
+              <svg id="daily-arrows" class="arrow-layer" viewBox="0 0 800 800"></svg>
+              <div id="daily-promo-overlay" class="promo-overlay hidden">
+                <div class="promo-dialog">
+                  <div style="font-weight:700;font-size:13px;">Choose Promotion</div>
+                  <div id="daily-promo-choices" class="promo-choices"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="board-footer">
+              <div class="row-inline board-tools">
+                <button id="daily-undo-btn" class="btn btn-compact"><span data-icon="undo"></span> Undo</button>
+                <button id="daily-reset-btn" class="btn btn-compact"><span data-icon="reset"></span> Reset</button>
+                <button id="daily-flip-btn" class="btn btn-compact"><span data-icon="flip"></span> Flip</button>
+              </div>
+              <div class="row-inline board-tools">
+                <button id="daily-hint-btn" class="btn btn-compact"><span data-icon="hint"></span> Hint</button>
+                <button id="daily-reveal-btn" class="btn btn-compact hidden"><span data-icon="eye"></span> Reveal</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-top">
+              <div class="panel-eyebrow">
+                <span id="daily-eyebrow">Phase 1 · Week 1 · 100–600 Elo</span>
+                <span id="daily-est-time" class="est-chip">~10 min</span>
+              </div>
+              <h1 id="daily-title" class="panel-title"></h1>
+              <div class="segmented" role="tablist">
+                <button id="seg-lesson" class="seg-btn active" role="tab" type="button">1. Lesson</button>
+                <button id="seg-exercises" class="seg-btn" role="tab" type="button">2. Exercises (0/5)</button>
+                <button id="seg-mission" class="seg-btn" role="tab" type="button">3. Mission</button>
+              </div>
+            </div>
+
+            <!-- Sub-panel A: Interactive Step-by-Step Lesson -->
+            <div id="panel-lesson" class="panel-flex">
+              <div class="panel-scroll lesson-scroll-body">
+                <div class="lesson-brief">
+                  <div id="daily-lesson-headline" class="lesson-headline"></div>
+                  <p id="daily-greeting" class="lesson-subtext"></p>
+                </div>
+
+                <div id="lesson-player" class="lesson-player">
+                  <div class="lesson-player-top">
+                    <div id="lesson-step-dots" class="lesson-step-dots" role="tablist" aria-label="Lesson steps"></div>
+                    <button id="lesson-voice-btn" type="button" class="btn btn-compact lesson-voice-btn" title="Listen with synced board highlights">
+                      <span data-icon="volume"></span>
+                      <span id="lesson-voice-label">Listen</span>
+                    </button>
+                  </div>
+                  <div class="coach-row">
+                    <div class="coach-avatar" aria-hidden="true">
+                      <svg viewBox="0 0 45 45" aria-hidden="true"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#f4f2ee"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#f4f2ee"/><circle cx="15" cy="15.5" r="1.1" fill="#312e2b"/></svg>
+                    </div>
+                    <div class="coach-bubble">
+                      <div id="lesson-step-title" class="lesson-step-title"></div>
+                      <p id="lesson-step-caption" class="lesson-step-caption"></p>
+                    </div>
+                  </div>
+                  <div class="lesson-player-controls">
+                    <button id="lesson-prev-step" type="button" class="btn"><span data-icon="chevronLeft"></span> Prev</button>
+                    <button id="lesson-play-btn" type="button" class="btn"><span data-icon="play"></span> <span id="lesson-play-label">Auto-Play</span></button>
+                    <button id="lesson-next-step" type="button" class="btn btn-soft">Next Step <span data-icon="chevronRight"></span></button>
+                  </div>
+                </div>
+
+                <div class="lesson-rules-card">
+                  <div class="lesson-rules-head">
+                    <span class="gate-label">Key Habit Takeaways</span>
+                    <div id="lesson-rule-pills" class="lesson-rule-pills"></div>
+                  </div>
+                  <div id="daily-lesson-points" class="lesson-rules-body"></div>
+                </div>
+              </div>
+
+              <div class="panel-sticky-foot">
+                <button id="daily-start-btn" type="button" class="btn btn-primary btn-lg btn-block">
+                  Start Today’s Exercises <span data-icon="chevronRight"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Sub-panel B: Exercises / Review Day / Exam -->
+            <div id="panel-exercises" class="hidden panel-flex">
+              <div class="panel-scroll">
+                <div id="daily-review-day-box" class="hidden">
+                  <p class="story-text">
+                    Review <strong>1 real Rapid game</strong> you played recently in Game Review (or step through a sample game) to spot your first hanging piece or 2-second rush move, then save your focus for the next phase.
+                  </p>
+                  <button id="daily-open-review-btn" type="button" class="btn btn-primary" style="margin-bottom:12px;">
+                    Open Game Review <span data-icon="chevronRight"></span>
+                  </button>
+                </div>
+
+                <div id="daily-exam-banner" class="feedback-box warn hidden"></div>
+                <div id="daily-ex-dots" class="exercise-strip"></div>
+
+                <div class="coach-row">
+                  <div class="coach-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 45 45" aria-hidden="true"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#f4f2ee"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#f4f2ee"/><circle cx="15" cy="15.5" r="1.1" fill="#312e2b"/></svg>
+                  </div>
+                  <div class="coach-bubble">
+                    <h3 id="daily-ex-title" class="ex-title"></h3>
+                    <p id="daily-ex-story" class="story-text"></p>
+                  </div>
+                </div>
+
+                <div id="daily-pause-wrap" class="pause-bar-wrap hidden">
+                  <div class="pause-top">
+                    <span id="daily-pause-label">Scan the board before answering...</span>
+                    <button id="daily-pause-skip" class="btn btn-compact">Skip</button>
+                  </div>
+                  <div class="pause-track"><div id="daily-pause-fill" class="pause-fill"></div></div>
+                </div>
+
+                <div id="daily-helper-note" class="helper-note hidden"></div>
+
+                <div id="daily-gate-box" class="gate-section hidden">
+                  <div class="gate-label">Step 1 · Threat &amp; Safety Scan</div>
+                  <div id="daily-gate-q" class="gate-q"></div>
+                  <div id="daily-gate-opts" class="option-list"></div>
+                </div>
+
+                <div id="daily-action-box" class="gate-section hidden">
+                  <div id="daily-action-label" class="gate-label">Step 2 · Play on the Board</div>
+                  <div id="daily-action-text" class="action-text"></div>
+                </div>
+
+                <div id="daily-hint-box" class="hint-text hidden"></div>
+                <div id="daily-feedback" class="feedback-box hidden"></div>
+              </div>
+
+              <div class="row-inline panel-sticky-foot" style="justify-content:space-between;">
+                <button id="daily-ex-prev" class="btn"><span data-icon="chevronLeft"></span> Prev</button>
+                <button id="daily-ex-next" class="btn btn-primary">Next <span data-icon="chevronRight"></span></button>
+              </div>
+            </div>
+
+            <!-- Sub-panel C: Daily Mission & Unlock -->
+            <div id="panel-mission" class="hidden panel-scroll">
+              <div class="coach-row">
+                <div class="coach-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 45 45" aria-hidden="true"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#f4f2ee"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#f4f2ee"/><circle cx="15" cy="15.5" r="1.1" fill="#312e2b"/></svg>
+                </div>
+                <div class="coach-bubble">
+                  <div class="gate-label">Today’s Rapid Game Assignment</div>
+                  <p id="daily-mission-text" class="story-text" style="margin:0;color:var(--text);"></p>
+                </div>
+              </div>
+
+              <div class="feedback-box" style="margin-top:12px;">
+                Play 10|0 or 15|10 Rapid rather than 3-minute Blitz so you actually have time to run your pre-move scan.
+              </div>
+              <button id="daily-complete-btn" class="btn btn-success" style="width:100%;justify-content:center;">
+                Complete Day &amp; Continue <span data-icon="chevronRight"></span>
+              </button>
+
+              <div id="day-postgame-box" class="day-postgame-box">
+                <div class="gate-label" style="margin:0;">After Completing: Check Today’s Real Games</div>
+                <div id="day-postgame-hint" class="postgame-hint">
+                  Review a game you played today (Coach Spar or Chess.com/Lichess). Any mistakes are auto-saved into <strong>Due Today</strong> for tomorrow’s warmup.
+                </div>
+                <div class="row-inline">
+                  <select id="mission-api-site" class="select-input" style="width:112px;">
+                    <option value="chesscom">Chess.com</option>
+                    <option value="lichess">Lichess</option>
+                  </select>
+                  <input id="mission-api-username" class="text-input" placeholder="Username..." style="flex:1;min-width:120px;" />
+                  <button id="mission-scan-game-btn" type="button" class="btn btn-primary btn-compact"><span data-icon="activity"></span> Check Game</button>
+                </div>
+                <div class="row-inline">
+                  <button id="mission-review-spar-btn" type="button" class="btn btn-compact"><span data-icon="swords"></span> Check Last Coach Spar</button>
+                  <button id="mission-play-spar-btn" type="button" class="btn btn-compact">Play 1 Spar Game</button>
+                </div>
+                <div id="day-postgame-result" class="hidden"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: PRACTICE LIBRARY (ALL EXERCISES + PERSONAL DECK) ==================== -->
+      <section id="view-drills" class="view">
+        <div id="library-bar" class="library-bar"></div>
+
+        <div class="workspace-grid">
+          <div class="board-card">
+            <div class="board-header">
+              <span id="lib-turn-badge" class="turn-badge">
+                <span class="turn-dot white"></span>
+                <span>White to move</span>
+              </span>
+              <span id="lib-material-badge" class="brand-sub"></span>
+            </div>
+
+            <div class="board-wrap">
+              <div id="lib-board" class="board-grid"></div>
+              <svg id="lib-arrows" class="arrow-layer" viewBox="0 0 800 800"></svg>
+              <div id="lib-promo-overlay" class="promo-overlay hidden">
+                <div class="promo-dialog">
+                  <div style="font-weight:700;font-size:13px;">Choose Promotion</div>
+                  <div id="lib-promo-choices" class="promo-choices"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="board-footer">
+              <div class="row-inline board-tools">
+                <button id="lib-undo-btn" class="btn btn-compact"><span data-icon="undo"></span> Undo</button>
+                <button id="lib-reset-btn" class="btn btn-compact"><span data-icon="reset"></span> Reset</button>
+                <button id="lib-flip-btn" class="btn btn-compact"><span data-icon="flip"></span> Flip</button>
+              </div>
+              <div class="row-inline board-tools">
+                <button id="lib-hint-btn" class="btn btn-compact"><span data-icon="hint"></span> Hint</button>
+                <button id="lib-reveal-btn" class="btn btn-compact hidden"><span data-icon="eye"></span> Reveal</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-top" style="padding-bottom:8px;">
+              <div class="panel-eyebrow"><span>Practice Library · Spaced Repetition</span><span>Hover a square name to preview</span></div>
+              <div id="lib-ex-dots" class="exercise-strip" style="margin-bottom:0;"></div>
+            </div>
+
+            <div class="panel-scroll">
+              <div class="coach-row">
+                <div class="coach-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 45 45" aria-hidden="true"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#f4f2ee"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#f4f2ee"/><circle cx="15" cy="15.5" r="1.1" fill="#312e2b"/></svg>
+                </div>
+                <div class="coach-bubble">
+                  <h3 id="lib-ex-title" class="ex-title"></h3>
+                  <p id="lib-ex-story" class="story-text"></p>
+                </div>
+              </div>
+
+              <div id="lib-pause-wrap" class="pause-bar-wrap hidden">
+                <div class="pause-top">
+                  <span id="lib-pause-label">Scan the board before answering...</span>
+                  <button id="lib-pause-skip" class="btn btn-compact">Skip</button>
+                </div>
+                <div class="pause-track"><div id="lib-pause-fill" class="pause-fill"></div></div>
+              </div>
+
+              <div id="lib-helper-note" class="helper-note hidden"></div>
+
+              <div id="lib-gate-box" class="gate-section hidden">
+                <div class="gate-label">Step 1 · Threat &amp; Safety Scan</div>
+                <div id="lib-gate-q" class="gate-q"></div>
+                <div id="lib-gate-opts" class="option-list"></div>
+              </div>
+
+              <div id="lib-action-box" class="gate-section hidden">
+                <div id="lib-action-label" class="gate-label">Step 2 · Play on the Board</div>
+                <div id="lib-action-text" class="action-text"></div>
+              </div>
+
+              <div id="lib-hint-box" class="hint-text hidden"></div>
+              <div id="lib-feedback" class="feedback-box hidden"></div>
+            </div>
+
+            <div class="row-inline panel-sticky-foot" style="justify-content:space-between;">
+              <button id="lib-ex-prev" class="btn"><span data-icon="chevronLeft"></span> Prev</button>
+              <button id="lib-delete-custom-btn" class="btn btn-danger hidden">Remove from Deck</button>
+              <button id="lib-ex-next" class="btn btn-primary">Next <span data-icon="chevronRight"></span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: ENGINE-FREE GAME REVIEW ==================== -->
+      <section id="view-review" class="view">
+        <div class="workspace-grid">
+          <div class="board-card">
+            <div class="board-header">
+              <span id="review-players-label" class="turn-badge" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Load a game to begin</span>
+              <button id="review-flip-btn" class="btn btn-compact"><span data-icon="flip"></span> Flip</button>
+            </div>
+            <div class="review-board-stage">
+              <div id="eval-bar" class="eval-bar" title="Position Evaluation Bar (White vs Black)">
+                <div id="eval-bar-fill" class="eval-bar-fill" style="height:50%;"></div>
+                <span id="eval-bar-score" class="eval-bar-score on-white">0.0</span>
+              </div>
+              <div id="review-board-wrap" class="board-wrap" tabindex="0">
+                <div id="review-board" class="board-grid"></div>
+                <svg id="review-arrows" class="arrow-layer" viewBox="0 0 800 800"></svg>
+              </div>
+            </div>
+            <div class="board-footer">
+              <div class="row-inline board-tools">
+                <button id="rev-start" class="btn btn-compact" title="First move (Home)" aria-label="First move"><span data-icon="chevronsLeft"></span></button>
+                <button id="rev-prev" class="btn btn-compact" title="Previous move (Left Arrow)"><span data-icon="chevronLeft"></span> Prev</button>
+                <button id="rev-next" class="btn btn-compact" title="Next move (Right Arrow)">Next <span data-icon="chevronRight"></span></button>
+                <button id="rev-end" class="btn btn-compact" title="Last move (End)" aria-label="Last move"><span data-icon="chevronsRight"></span></button>
+              </div>
+              <span id="rev-clock-badge" class="stat-summary" title="Use Left and Right arrow keys to step through moves">Keys ← / →</span>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-top">
+              <div class="review-head-row">
+                <div>
+                  <div class="panel-eyebrow" style="margin-bottom:1px;">
+                    <span>Engine-Free Habit Coach</span>
+                  </div>
+                  <h2 class="panel-title" style="margin:0;">Game Review Studio</h2>
+                </div>
+                <div class="row-inline">
+                  <button id="review-auto-voice-btn" type="button" class="btn btn-compact btn-voice-pill on" title="Automatically speak callouts when loading a game or stepping onto mistake moves">
+                    <span data-icon="sparkles"></span> <span id="review-auto-voice-label">Auto-Voice: ON</span>
+                  </button>
+                  <button id="review-voice-btn" type="button" class="btn btn-compact lesson-voice-btn" title="Play all coach explanations in sequence">
+                    <span data-icon="volume"></span> <span id="review-voice-label">Listen</span>
+                  </button>
+                </div>
+              </div>
+
+              <div id="review-summary-bar" class="review-summary-bar"></div>
+
+              <div class="segmented" role="tablist" aria-label="Game Review Panels">
+                <button id="rev-seg-report" type="button" class="seg-btn active" role="tab">Report &amp; Moves</button>
+                <button id="rev-seg-import" type="button" class="seg-btn" role="tab">Load / Fetch</button>
+                <button id="rev-seg-log" type="button" class="seg-btn" role="tab">Habit Log</button>
+              </div>
+            </div>
+
+            <!-- Review Sub-panel 1: Report, Moves & Callouts -->
+            <div id="review-panel-report" class="panel-scroll">
+              <div id="review-eval-graph" class="eval-graph hidden" title="Click any bar to jump to that move"></div>
+              <div id="review-move-feedback" class="move-feedback-strip hidden">
+                <div id="review-move-feedback-text" class="move-feedback-text"></div>
+                <button id="review-preview-best-btn" type="button" class="btn btn-compact btn-primary hidden"></button>
+              </div>
+              <div id="review-move-list" class="move-list hidden"></div>
+              <div class="review-actions-bar">
+                <span class="gate-label" style="margin:0;">Coach Findings</span>
+                <button id="save-blunder-btn" type="button" class="btn btn-compact"><span data-icon="bookmark"></span> Save Move to Blunder Deck</button>
+              </div>
+              <div id="review-callouts" class="callout-list"></div>
+            </div>
+
+            <!-- Review Sub-panel 2: Import / Sample / Chess.com & Lichess Fetch -->
+            <div id="review-panel-import" class="panel-scroll hidden">
+              <div class="import-card">
+                <div class="gate-label">Sample Beginner Games</div>
+                <div class="row-inline">
+                  <select id="sample-pgn-select" class="select-input" style="flex:1;min-width:190px;">
+                    <option value="">Load a sample beginner game...</option>
+                  </select>
+                  <button id="load-sample-btn" type="button" class="btn btn-primary">Load</button>
+                </div>
+              </div>
+
+              <div class="import-card">
+                <div class="gate-label">Fetch Recent Games (Chess.com / Lichess)</div>
+                <div class="import-help">
+                  Reads public game archives straight in your browser — press Enter or click Fetch.
+                </div>
+                <div class="row-inline">
+                  <select id="api-site" class="select-input" style="width:118px;">
+                    <option value="chesscom">Chess.com</option>
+                    <option value="lichess">Lichess</option>
+                  </select>
+                  <input id="api-username" class="text-input" placeholder="Public username..." style="flex:1;min-width:130px;" />
+                  <button id="api-fetch-btn" type="button" class="btn btn-primary">Fetch</button>
+                  <button id="api-dna-btn" type="button" class="btn" title="Analyze last 15 games at once and build your custom Blunder Deck"><span data-icon="activity"></span> Scan 15 Games</button>
+                </div>
+                <div id="api-dna-box" class="hidden" style="margin-top:8px;"></div>
+                <div id="api-games-list" style="margin-top:8px;display:grid;gap:5px;"></div>
+              </div>
+
+              <div class="import-card" style="margin-bottom:0;">
+                <div class="gate-label">Or Paste Any PGN</div>
+                <textarea id="pgn-input" class="pgn-input" placeholder="Paste any Chess.com or Lichess PGN here..."></textarea>
+                <div class="row-inline" style="margin-top:8px;">
+                  <select id="review-perspective" class="select-input" style="width:136px;" title="Which side's moves to analyze">
+                    <option value="auto">Auto Side</option>
+                    <option value="w">Analyze White</option>
+                    <option value="b">Analyze Black</option>
+                  </select>
+                  <button id="parse-pgn-btn" type="button" class="btn btn-primary">Analyze PGN</button>
+                </div>
+                <div id="pgn-error" class="hidden" style="margin-top:8px;"></div>
+              </div>
+            </div>
+
+            <!-- Review Sub-panel 3: Post-Game Habit Log -->
+            <div id="review-panel-log" class="panel-scroll hidden">
+              <div class="gate-section" style="margin-bottom:0;">
+                <div class="gate-label">Post-Game Habit Log</div>
+                <p class="story-text" style="font-size:12.5px;">
+                  Complete after each Rapid game to turn blunders into repeatable habits:
+                </p>
+                <div class="checklist-grid">
+                  <label class="check-row"><input type="checkbox" id="chk-center" /> Developed minor pieces and castled within 10 moves.</label>
+                  <label class="check-row"><input type="checkbox" id="chk-rush" /> Avoided moving in 2–4 seconds with minutes left on the clock.</label>
+                  <label class="check-row"><input type="checkbox" id="chk-first-blunder" /> Found the first hanging piece and understood why I missed it.</label>
+                  <div class="row-inline" style="margin-top:6px;">
+                    <input id="next-games-focus" class="text-input" placeholder="Focus for my next 5 Rapid games..." style="flex:1;" />
+                    <button id="save-focus-btn" type="button" class="btn btn-success">Save</button>
+                  </div>
+                  <div id="focus-saved-msg" style="font-size:11.5px;color:var(--green-soft);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: COACH SPARRING ARENA & ENDGAME LAB ==================== -->
+      <section id="view-spar" class="view">
+        <div class="workspace-grid">
+          <div class="board-card">
+            <div class="board-header">
+              <span id="spar-turn-badge" class="turn-badge">
+                <span class="turn-dot white"></span>
+                <span>White to move</span>
+              </span>
+              <span id="spar-material-badge" class="brand-sub">Material: Even</span>
+            </div>
+            <div class="board-wrap" id="spar-board-wrap">
+              <div id="spar-board" class="board-grid"></div>
+              <svg id="spar-arrows" class="arrow-layer" viewBox="0 0 800 800"></svg>
+              <div id="spar-promo-overlay" class="promo-overlay hidden">
+                <div class="promo-dialog">
+                  <div style="font-weight:700;font-size:13px;">Choose Promotion</div>
+                  <div id="spar-promo-choices" class="promo-choices"></div>
+                </div>
+              </div>
+            </div>
+            <div class="board-footer">
+              <div class="row-inline board-tools">
+                <button id="spar-new-btn" type="button" class="btn btn-compact"><span data-icon="reset"></span> New</button>
+                <button id="spar-undo-btn" type="button" class="btn btn-compact"><span data-icon="undo"></span> Undo</button>
+                <button id="spar-flip-btn" type="button" class="btn btn-compact"><span data-icon="flip"></span> Flip</button>
+                <button id="spar-hint-btn" type="button" class="btn btn-compact"><span data-icon="hint"></span> Hint</button>
+              </div>
+              <button id="spar-shield-btn" type="button" class="btn btn-compact btn-voice-pill on" title="Pause before allowing a 1-move hanging blunder or mate">
+                <span data-icon="shield"></span> <span id="spar-shield-label">Blunder Shield: ON</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-top">
+              <div class="review-head-row" style="margin-bottom:8px;">
+                <div>
+                  <div class="panel-eyebrow" style="margin-bottom:1px;">
+                    <span>Interactive Coach Spar</span>
+                    <span id="spar-mode-tag">Live Blunder Shield + Voice</span>
+                  </div>
+                  <h2 class="panel-title" style="margin:0;">Play &amp; Learn with Coach Bot</h2>
+                </div>
+                <button id="spar-voice-btn" type="button" class="btn btn-compact btn-voice-pill on" title="Speak Blunder Shield warnings using Coach Andrew voice">
+                  <span data-icon="volume"></span> <span id="spar-voice-label">Voice: ON</span>
+                </button>
+              </div>
+
+              <div class="spar-controls-grid">
+                <select id="spar-preset" class="select-input" title="Choose full game, guided opening trainer, or endgame conversion">
+                  <option value="full">Full Game vs Coach Bot</option>
+                  <option value="open_white">Opening: Safe Italian / Center (White)</option>
+                  <option value="open_black_e4">Opening: Solid Black vs 1.e4 Traps</option>
+                  <option value="open_black_d4">Opening: Solid Black vs 1.d4 Setup</option>
+                  <option value="kq_mate">Endgame: Deliver Q+K Mate (No Stalemate)</option>
+                  <option value="ladder_mate">Endgame: Ladder Mate (2 Rooks vs K)</option>
+                  <option value="kr_mate">Endgame: Deliver R+K Mate</option>
+                  <option value="kp_race">Endgame: Promote Pawn Race (K+P)</option>
+                  <option value="up_rook">Conversion: Win Up a Rook (+5)</option>
+                </select>
+                <select id="spar-elo" class="select-input" title="Bot strength">
+                  <option value="400">400 Elo (Beginner)</option>
+                  <option value="600" selected>600 Elo (Balanced)</option>
+                  <option value="800">800 Elo (Sharp)</option>
+                </select>
+                <select id="spar-color" class="select-input" title="Your piece color">
+                  <option value="w" selected>Play White</option>
+                  <option value="b">Play Black</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="panel-scroll">
+              <div id="spar-coach-box" class="spar-coach-box">
+                <div class="coach-row">
+                  <div class="coach-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 45 45" aria-hidden="true"><path d="M22 10c10.5 1 16.5 8 16 29H15c0-9 10-6.5 8-21" fill="#f4f2ee"/><path d="M24 18c.38 2.91-5.55 7.37-8 9-3 2-2.82 4.34-5 4-1.042-.94 1.41-3.04 0-3-1 0 .19 1.23-1 2-1 0-4.003 1-4-4 0-2 6-12 6-12s1.89-1.9 2-3.5c-.73-.994-.5-2-.5-3 1-1 3 2.5 3 2.5h2s.78-1.992 2.5-3c1 0 1 3 1 3" fill="#f4f2ee"/><circle cx="15" cy="15.5" r="1.1" fill="#312e2b"/></svg>
+                  </div>
+                  <div class="coach-bubble">
+                    <div id="spar-coach-title" class="coach-bubble-title">Coach Advisor Ready</div>
+                    <div id="spar-coach-msg" class="coach-bubble-text">Play on the board. Blunder Shield watches every move for undefended pieces or mate threats before confirming.</div>
+                    <div id="spar-opening-plan" class="opening-plan-chips hidden"></div>
+                    <div id="spar-blunder-actions" class="row-inline hidden" style="margin-top:10px;">
+                      <button id="spar-rethink-btn" type="button" class="btn btn-primary"><span data-icon="undo"></span> Take Back &amp; Rethink</button>
+                      <button id="spar-ignore-btn" type="button" class="btn btn-danger">Play Anyway</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="spar-result-box" class="feedback-box success hidden">
+                <div id="spar-result-text" style="font-weight:650;margin-bottom:7px;"></div>
+                <div class="row-inline">
+                  <button id="spar-to-review-btn" type="button" class="btn btn-primary btn-compact"><span data-icon="sparkles"></span> Analyze Game in Review Studio</button>
+                  <button id="spar-again-btn" type="button" class="btn btn-compact"><span data-icon="reset"></span> Rematch</button>
+                </div>
+              </div>
+
+              <div class="gate-label" style="margin: 14px 0 6px;">Live Moves</div>
+              <div id="spar-move-list" class="move-list" style="max-height:190px;margin-bottom:0;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: PRE-MOVE HABIT CARD ==================== -->
+      <section id="view-card" class="view">
+        <div class="page-scroll card-page">
+          <div class="card-sheet">
+            <div class="row-inline" style="justify-content:space-between;margin-bottom:10px;">
+              <div>
+                <h2 class="card-sheet-title">Anti-Blunder Pre-Move Checklist (100 → 1000)</h2>
+                <div class="brand-sub">Keep open beside Chess.com or Lichess during 10|0 / 15|10 Rapid games</div>
+              </div>
+              <div class="row-inline no-print">
+                <button id="print-card-btn" class="btn btn-primary"><span data-icon="printer"></span> Print / PDF</button>
+                <button type="button" class="btn" data-goto-tab="settings"><span data-icon="chevronLeft"></span> Settings</button>
+              </div>
+            </div>
+
+            <div class="feedback-box warn" style="margin-top:10px;">
+              <strong>My Current Focus:</strong> <span id="card-focus-text">Pause 5 seconds before every move and scan for undefended pieces.</span>
+            </div>
+
+            <div class="habit-rules">
+              <div class="habit-rule-card">
+                <h3>1. Check Their Last Move (CCT)</h3>
+                <p style="margin:0;font-size:13px;color:var(--text-dim);">Did they give <strong>Check</strong>, <strong>Attack</strong> any of my pieces, or threaten <strong>Checkmate</strong> on the next move?</p>
+              </div>
+              <div class="habit-rule-card">
+                <h3>2. Count Defenders &amp; Check Pins</h3>
+                <p style="margin:0;font-size:13px;color:var(--text-dim);">Count attackers vs. defenders before capturing—and scan long diagonals for Bishops, Queens, and hidden pins.</p>
+              </div>
+              <div class="habit-rule-card">
+                <h3>3. Think 1 Reply Ahead (600+)</h3>
+                <p style="margin:0;font-size:13px;color:var(--text-dim);">Before confirming your move: <em>"If I move here, what is my opponent's best reply (check, capture, fork)?"</em></p>
+              </div>
+              <div class="habit-rule-card">
+                <h3>4. Endgame Discipline (800+)</h3>
+                <p style="margin:0;font-size:13px;color:var(--text-dim);">Ahead? Trade Queens. Behind? Keep Queens. Winning vs. lone King? Always check or leave 1 legal square (no Stalemate). Activate your King in pawn endgames.</p>
+              </div>
+            </div>
+
+            <div class="card-sheet-foot">
+              <span>100% local static web app — zero tracking, zero ads, zero data sent to servers. Use strictly for practice and reviewing finished games.</span>
+              <a href="blog/how-to-use-anti-blunder-chess.html" class="no-print">How to Use This Site &amp; Guides →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: SETTINGS ==================== -->
+      <section id="view-settings" class="view">
+        <div class="page-scroll settings-wrap">
+          <header class="settings-head">
+            <div class="eyebrow">SETTINGS</div>
+            <h1 class="settings-title">Training &amp; Appearance</h1>
+            <p class="section-sub">Everything is stored locally in your browser — no account, no tracking, no ads.</p>
+          </header>
+
+          <section class="settings-group">
+            <h2 class="settings-group-title">Board Theme</h2>
+            <p class="settings-group-sub">Choose how the chessboard looks across lessons, drills, and review.</p>
+            <div class="theme-options">
+              <button type="button" id="theme-green-btn" class="theme-option active" data-board-theme-choice="green" aria-pressed="true">
+                <span class="theme-swatch" aria-hidden="true">
+                  <i style="background:#ebecd0"></i><i style="background:#739552"></i><i style="background:#739552"></i><i style="background:#ebecd0"></i>
+                </span>
+                <span class="theme-option-text">
+                  <strong>Cream &amp; Green</strong>
+                  <small>Chess.com signature</small>
+                </span>
+                <span class="theme-check" data-icon="check"></span>
+              </button>
+              <button type="button" id="theme-wood-btn" class="theme-option" data-board-theme-choice="wood" aria-pressed="false">
+                <span class="theme-swatch" aria-hidden="true">
+                  <i style="background:#f0d9b5"></i><i style="background:#b58863"></i><i style="background:#b58863"></i><i style="background:#f0d9b5"></i>
+                </span>
+                <span class="theme-option-text">
+                  <strong>Classic Wood</strong>
+                  <small>Warm tournament wood</small>
+                </span>
+                <span class="theme-check" data-icon="check"></span>
+              </button>
+            </div>
+          </section>
+
+          <section class="settings-group">
+            <h2 class="settings-group-title">Training Habits</h2>
+            <div class="settings-rows">
+              <button id="toggle-pause" type="button" class="menu-row">
+                <span>3s Pre-Move Scan Pause</span>
+                <span id="state-pause" class="menu-state on">ON</span>
+              </button>
+              <button id="toggle-helper" type="button" class="menu-row">
+                <span>Coach Speaking Prompts</span>
+                <span id="state-helper" class="menu-state">OFF</span>
+              </button>
+              <button id="toggle-explorer" type="button" class="menu-row">
+                <span>Legal Move Dots on Click</span>
+                <span id="state-explorer" class="menu-state on">ON</span>
+              </button>
+              <button id="toggle-unlock-all" type="button" class="menu-row">
+                <span>Unlock All 30 Days</span>
+                <span id="state-unlock-all" class="menu-state on">ON</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="settings-group">
+            <h2 class="settings-group-title">Audio &amp; Coach Voice</h2>
+            <div class="settings-rows">
+              <button id="toggle-sound" type="button" class="menu-row">
+                <span>Wooden Board Sounds</span>
+                <span id="state-sound" class="menu-state on">ON</span>
+              </button>
+              <button id="toggle-review-voice" type="button" class="menu-row">
+                <span>Auto-Speak Review Mistakes</span>
+                <span id="state-review-voice" class="menu-state on">ON</span>
+              </button>
+              <button id="toggle-ai-voice" type="button" class="menu-row">
+                <span>Browser TTS Fallback</span>
+                <span id="state-ai-voice" class="menu-state">OFF</span>
+              </button>
+              <button id="open-voice-studio-btn" type="button" class="menu-row">
+                <span>Voice Recording Studio</span>
+                <span id="state-voice-count" class="menu-state">0/91</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="settings-group">
+            <h2 class="settings-group-title">Progress &amp; Backups</h2>
+            <p class="settings-group-sub">Move your streak, mastered drills, and Blunder Deck between browsers or devices.</p>
+            <div class="settings-rows">
+              <button id="export-progress-btn" type="button" class="menu-row">
+                <span>Backup Progress (.json)</span>
+                <span class="menu-state">Export</span>
+              </button>
+              <button id="import-progress-btn" type="button" class="menu-row">
+                <span>Restore Progress Backup</span>
+                <span class="menu-state">Import</span>
+              </button>
+              <button id="open-sync-modal-btn" type="button" class="menu-row">
+                <span>Cross-Device Sync Code</span>
+                <span class="menu-state">Share / Load</span>
+              </button>
+            </div>
+            <div id="backup-status" class="settings-inline-status hidden" role="status" aria-live="polite"></div>
+            <input id="import-progress-input" type="file" accept=".json,application/json" class="hidden" />
+            <div class="settings-action-row">
+              <button type="button" class="btn" data-goto-tab="card"><span data-icon="clipboardList"></span> Pre-Move Checklist</button>
+              <button type="button" class="btn" id="settings-open-dna-btn"><span data-icon="activity"></span> 15-Game Blunder DNA Scanner</button>
+            </div>
+          </section>
+
+          <section class="settings-group">
+            <h2 class="settings-group-title">Guides &amp; Help</h2>
+            <div class="settings-action-row">
+              <a class="btn" href="blog/index.html" style="text-decoration:none;"><span data-icon="book"></span> Beginner Chess Guides</a>
+              <a class="btn" href="blog/how-to-use-anti-blunder-chess.html" style="text-decoration:none;"><span data-icon="compass"></span> How to Use This Site</a>
+            </div>
+          </section>
+
+          <section class="settings-group settings-danger">
+            <h2 class="settings-group-title">Reset Progress</h2>
+            <p class="settings-group-sub">Clears completed days, mastered drills, streak, and your Blunder Deck. This cannot be undone.</p>
+            <button id="reset-all-btn" type="button" class="btn btn-danger"><span data-icon="trash"></span> Reset All Course Progress</button>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================== 2-MINUTE LEVEL PLACEMENT TEST MODAL ==================== -->
+  <div id="placement-modal" class="voice-modal hidden" role="dialog" aria-modal="true" aria-labelledby="place-modal-title">
+    <div class="voice-dialog" style="width:min(760px,100%);">
+      <div class="voice-dialog-head">
+        <div>
+          <h2 id="place-modal-title" style="margin:0;font-size:17px;">2-Minute Level Placement Check</h2>
+          <div class="brand-sub">Solve 6 quick checkpoints so you start on the right Phase (Day 1, Day 8, Day 15, or Day 23)</div>
+        </div>
+        <div class="row-inline">
+          <span id="place-progress" class="badge-pill">Question 1 / 6</span>
+          <button id="place-close-btn" type="button" class="btn" aria-label="Close Placement Test"><span data-icon="close"></span></button>
+        </div>
+      </div>
+
+      <div id="place-body" class="placement-grid">
+        <div>
+          <div class="board-wrap" style="width:100%;">
+            <div id="place-board" class="board-grid"></div>
+            <svg id="place-arrows" class="arrow-layer" viewBox="0 0 800 800"></svg>
+          </div>
+        </div>
+        <div>
+          <div id="place-phase-tag" class="gate-label">Checkpoint 1 · 100–400 Elo</div>
+          <div id="place-question" style="font-size:14.5px;font-weight:650;margin-bottom:8px;"></div>
+          <div id="place-hint" class="story-text" style="font-size:12.5px;">Click the best move on the board (or skip if unsure).</div>
+          <div id="place-status" class="feedback-box hidden"></div>
+          <div class="row-inline" style="margin-top:8px;">
+            <button id="place-skip-btn" type="button" class="btn">Not Sure / Skip →</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="place-finish-box" class="hidden" style="background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:16px;">
+        <div class="row-inline" style="justify-content:space-between;margin-bottom:8px;">
+          <h3 id="place-result-title" style="margin:0;font-size:16px;"></h3>
+          <span id="place-score-badge" class="badge-pill"></span>
+        </div>
+        <p id="place-result-desc" class="story-text"></p>
+        <div class="row-inline">
+          <button id="place-apply-btn" type="button" class="btn btn-primary"></button>
+          <button id="place-retry-btn" type="button" class="btn">Retake Check</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HUMAN VOICE RECORDING STUDIO MODAL ==================== -->
+  <div id="voice-studio-modal" class="voice-modal hidden" role="dialog" aria-modal="true" aria-labelledby="vs-modal-title">
+    <div class="voice-dialog">
+      <div class="voice-dialog-head">
+        <div>
+          <h2 id="vs-modal-title" style="margin:0;font-size:17px;">Coach Human Voice Studio</h2>
+          <div class="brand-sub">Record or upload real MP3/M4A/WebM clips (100% human audio for Vercel)</div>
+        </div>
+        <div class="row-inline">
+          <span id="vs-progress" class="badge-pill">0 / 91 Recorded</span>
+          <button id="vs-close-btn" type="button" class="btn" aria-label="Close Voice Studio"><span data-icon="close"></span></button>
+        </div>
+      </div>
+
+      <div class="vs-toolbar">
+        <div class="row-inline" style="flex-wrap:wrap;">
+          <label for="vs-day-filter" class="brand-sub">Filter:</label>
+          <select id="vs-day-filter" class="select-input"></select>
+          <button id="vs-next-unrec-btn" type="button" class="btn">Next Unrecorded</button>
+        </div>
+        <button id="vs-export-btn" type="button" class="btn btn-primary" title="Download all recorded audio + manifest.js in one zip for your audio/ folder">
+          <span data-icon="download"></span> Download Voice Pack (.zip)
+        </button>
+      </div>
+
+      <div id="vs-active-card" class="vs-prompter">
+        <div class="vs-prompter-meta">
+          <span id="vs-step-label" class="gate-label" style="margin:0;">Day 1 · Step 1 (d01-s1)</span>
+          <span id="vs-clip-source" class="brand-sub">Not recorded yet</span>
+        </div>
+        <div id="vs-step-title" class="vs-prompter-title"></div>
+        <p id="vs-step-script" class="vs-prompter-script"></p>
+        <div id="vs-step-read-aloud" class="vs-prompter-guide"></div>
+
+        <div class="vs-controls">
+          <div class="row-inline" style="flex-wrap:wrap;">
+            <button id="vs-rec-btn" type="button" class="btn btn-rec"><span data-icon="mic"></span> <span id="vs-rec-label">Record Mic</span></button>
+            <span id="vs-rec-timer" class="vs-rec-timer hidden">0:00</span>
+            <button id="vs-play-btn" type="button" class="btn" disabled><span data-icon="play"></span> Play Clip</button>
+            <button id="vs-upload-btn" type="button" class="btn"><span data-icon="upload"></span> Upload Audio</button>
+            <input id="vs-upload-input" type="file" accept="audio/*" class="hidden" />
+            <button id="vs-del-btn" type="button" class="btn btn-danger" disabled><span data-icon="trash"></span> Delete</button>
+          </div>
+          <div class="row-inline">
+            <button id="vs-prev-step-btn" type="button" class="btn"><span data-icon="chevronLeft"></span> Prev</button>
+            <button id="vs-next-step-btn" type="button" class="btn btn-primary">Next <span data-icon="chevronRight"></span></button>
+          </div>
+        </div>
+        <div id="vs-status" class="vs-status hidden"></div>
+      </div>
+
+      <div id="vs-step-list" class="vs-step-list"></div>
+    </div>
+  </div>
+
+  <!-- ==================== SYNC & BACKUP MODAL ==================== -->
+  <div id="sync-modal" class="voice-modal hidden" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="voice-dialog sync-dialog">
+      <div class="voice-dialog-head">
+        <div>
+          <h2 id="sync-modal-title" style="margin:0;font-size:17px;">Sync &amp; Backup</h2>
+          <div class="brand-sub">Move your streak, mastered drills, and Blunder Deck between browsers or devices — codes are generated locally in your browser.</div>
+        </div>
+        <button id="sync-close-btn" type="button" class="btn" aria-label="Close Sync &amp; Backup"><span data-icon="close"></span></button>
+      </div>
+
+      <div class="sync-body">
+        <section class="sync-section">
+          <div class="sync-section-head">
+            <span class="sync-section-title">Share this device</span>
+            <span class="sync-section-sub">Copy this code from the device that has your progress.</span>
+          </div>
+          <textarea id="sync-export-code" class="sync-code-area" rows="3" readonly aria-label="Your sync code"></textarea>
+          <div class="sync-actions">
+            <button id="sync-copy-btn" type="button" class="btn btn-primary"><span data-icon="clipboard"></span> <span id="sync-copy-label">Copy Sync Code</span></button>
+            <span id="sync-copy-status" class="sync-status hidden" role="status"></span>
+          </div>
+        </section>
+
+        <section class="sync-section">
+          <div class="sync-section-head">
+            <span class="sync-section-title">Load on this device</span>
+            <span class="sync-section-sub">Paste the code from your other device to restore your progress here.</span>
+          </div>
+          <textarea id="sync-import-code" class="sync-code-area" rows="3" placeholder="Paste a sync code starting with ABC1:..." aria-label="Paste sync code"></textarea>
+          <div class="sync-actions">
+            <button id="sync-load-btn" type="button" class="btn btn-primary"><span data-icon="upload"></span> Load Sync Code</button>
+            <span id="sync-load-status" class="sync-status hidden" role="status"></span>
+          </div>
+        </section>
+      </div>
+
+      <div class="sync-foot">
+        <span>Prefer a file? Use Backup Progress (.json) and Restore Progress Backup in Settings.</span>
+        <button id="sync-close-foot-btn" type="button" class="btn btn-compact">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="icons.js?v=11"></script>
+  <script defer src="chess-core.js?v=11"></script>
+  <script defer src="pieces.js?v=11"></script>
+  <script defer src="drills-p1.js?v=11"></script>
+  <script defer src="drills-p2.js?v=11"></script>
+  <script defer src="drills-p3.js?v=11"></script>
+  <script defer src="drills-library.js?v=11"></script>
+  <script defer src="curriculum.js?v=11"></script>
+  <script defer src="audio/manifest.js?v=11"></script>
+  <script defer src="audio/review-manifest.js?v=11"></script>
+  <script defer src="app.js?v=11"></script>
+</body>
+</html>
