@@ -3993,9 +3993,39 @@
       // 4) Immediate negative capture evaluation next turn
       let flaggedMaterial = false;
       if (i + 1 < frames.length) {
-        const afterReply = Chess.analyzeMaterial(frames[i + 1].state);
-        const relAfter = perspective === 'w' ? afterReply.diff : -afterReply.diff;
-        if (relAfter - oppMatBefore <= -3 && out[out.length - 1]?.ply !== i) {
+        const replyFrame = frames[i + 1];
+        const afterReply = Chess.analyzeMaterial(replyFrame.state);
+        let relAfter = perspective === 'w' ? afterReply.diff : -afterReply.diff;
+
+        // If the opponent's reply captured and we recapture on that same square on
+        // the very next ply, judge the material after the completed trade instead.
+        // Equal trades (e.g. queen for queen) must never read as a material drop.
+        let adjustedForRecapture = false;
+        if (replyFrame.move && replyFrame.move.captured && i + 2 < frames.length) {
+          const recapture = frames[i + 2];
+          if (
+            recapture.move &&
+            recapture.move.captured &&
+            recapture.turnColor === mover &&
+            recapture.move.to === replyFrame.move.to
+          ) {
+            const afterRecapture = Chess.analyzeMaterial(recapture.state);
+            const relAfterRecapture = perspective === 'w' ? afterRecapture.diff : -afterRecapture.diff;
+            if (relAfterRecapture > relAfter) {
+              relAfter = relAfterRecapture;
+              adjustedForRecapture = true;
+            }
+          }
+        }
+
+        // A sacrifice that ends in our own checkmate on the next move is a win,
+        // not a material drop.
+        const playerMatedNext =
+          i + 2 < frames.length &&
+          frames[i + 2].turnColor === mover &&
+          Chess.isCheckmate(frames[i + 2].state);
+
+        if (relAfter - oppMatBefore <= -3 && !playerMatedNext && out[out.length - 1]?.ply !== i) {
           const lossPts = Math.abs(relAfter - oppMatBefore);
           const lossNumKey = 'num_' + Math.max(1, Math.min(15, lossPts));
           const better = findBetter();
@@ -4005,7 +4035,7 @@
             tag: 'blunder',
             betterMove: better,
             title: `Move ${cur.moveNumber}${mover === 'w' ? '.' : '...'} ${cur.san} — Material Drop`,
-            message: `This sequence lost ${lossPts} points of material on the reply (${frames[i + 1].san}).${clockMsg}${better ? ` Better move was ${better.san}.` : ''}`,
+            message: `This sequence lost ${lossPts} points of material ${adjustedForRecapture ? 'after the exchange' : 'on the reply'} (${replyFrame.san}).${clockMsg}${better ? ` Better move was ${better.san}.` : ''}`,
             arrows: frames[i + 1].move ? [{ from: frames[i + 1].move.from, to: frames[i + 1].move.to, color: 'red' }] : [],
             blunderMove: cur.move,
             voiceKeys: [
